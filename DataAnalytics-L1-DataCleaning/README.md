@@ -134,9 +134,18 @@ Through this project, I gained hands-on experience with Python, Pandas, data val
 - Data quality comparison report
 - Final validation summary
 
-## Dataset Source
+## Dataset Source and License
 
-Dirty Cafe Sales Dataset - Kaggle
+The original dataset used in this project is [Cafe Sales - Dirty Data for Cleaning Training](https://www.kaggle.com/datasets/ahmedmohamed2003/cafe-sales-dirty-data-for-cleaning-training), published by Ahmed Mohamed on Kaggle.
+
+The dataset contains 10,000 transactions and 8 columns and is licensed under [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
+
+The original data was modified as part of my data cleaning project. These modifications include standardizing invalid entries, handling missing values, correcting data types, reconstructing recoverable transaction values and validating data consistency.
+
+The cleaned dataset is distributed under the same CC BY-SA 4.0 license. Credit for the original dataset remains with its creator.
+
+The original dataset was used for practising data cleaning,
+preprocessing and data quality validation using Python.
 
 ## Author
 

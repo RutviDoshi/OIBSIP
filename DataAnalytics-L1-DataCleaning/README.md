@@ -118,6 +118,9 @@ Reliable data is important for businesses to understand their sales performance 
 Incorrect quantities, prices or transaction amounts can affect revenue calculations, while missing product information can affect product performance and inventory analysis.
 
 This project helped improve the reliability of the dataset while preserving transaction records and acknowledging the limitations of the available information.
+## Before and After Cleaning
+
+![Data Quality Comparison](before_after_chart.png)
 
 ## What I Learned
 
